@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Donation Form</title>
+</head>
+<body>
+
+  <h1>Book Donation Form</h1>
+  <p>Fill the form below to donate books to our school library.</p>
+
+  <form>
+    <fieldset>
+      <legend>Your Details</legend>
+
+      <label for="donorName">Your Name</label>
+      <br>
+      <input type="text" id="donorName" placeholder="Enter your full name">
+      <br>
+      <br>
+
+      <label for="classGrade">Class / Grade</label><br>
+      <input type="text" id="classGrade" placeholder="e.g. Grade 7">
+      <br>
+      <br>
+
+      <label for="donationDate">Donation Date</label>
+      <br>
+      <input type="date" id="donationDate">
+    </fieldset>
+    <br>
+
+    <fieldset>
+      <legend>Book Details</legend>
+
+      <label for="bookTitle">Book Title</label><br>
+      <input type="text" id="bookTitle" placeholder="Enter book name">
+      <br>
+      <br>
+
+      <label for="authorName">Author Name</label><br>
+      <input type="text" id="authorName" placeholder="Enter author name">
+      <br>
+      <br>
+
+      <label for="category">Choose Category</label>
+      <br>
+      <select id="category">
+        <option value="">Select category</option>
+        <option value="Fiction">Fiction</option>
+        <option value="Science">Science</option>
+        <option value="History">History</option>
+        <option value="Comics">Comics</option>
+      </select>
+      <br>
+      <br>
+      <label>Book Condition</label>
+      <br>
+      <input type="radio" name="condition" value="New"> New
+      <br>
+      <input type="radio" name="condition" value="Good"> Good
+      <br>
+      <input type="radio" name="condition" value="Fair"> Fair
+      <br>
+      <br>
+      <label for="notes">Any notes about the book</label>
+      <br>
+      <textarea id="notes" rows="3" cols="40" placeholder="e.g. Hardcover, clean pages"></textarea>
+    </fieldset>
+    <br>
+    <button type="submit">Donate Book</button>
+  </form>
+</body>
+</html>
