@@ -1,40 +1,43 @@
 body {
-    background-color: darkred;
-    background-image: linear-gradient(to bottom , darkblue , navy);
-    background-repeat: no-repeat;
-    background-position: top center;
-    font-family: Arial, sans-serif;
+  background-color: navy;
+  background-image: linear-gradient(to bottom, darkblue, skyblue);
+  font-family: Arial, sans-serif;
+  color: white;
 }
-.page-header{
-    background-image: linear-gradient(to right , purple , coral);
-    border-radius: 20px;
-    text-align: center;
-    color: white;
+
+.weather-card {
+  background-image: linear-gradient(to right, dodgerblue, mediumpurple);
+  border-radius: 15px;
+  text-align: center;
+  padding: 15px;
+  margin-bottom: 15px;
 }
-.fact-card{
-    background-color: blueviolet;
-    border-radius: 12px;
-    color: white;
+
+.forecast-card {
+  background-color: slateblue;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
 }
-.fact-card h2{
-    color: coral;
+
+.sun-icon {
+  width: 50px;
+  height: 50px;
+  background-color: gold;
+  border-radius: 50%;
+  animation: float 2s infinite alternate;
 }
-.star{
-width: 60px;
-height: 60px;
-background-color: lightslategray;
-border-radius: 50%;
-animation: twinkle 2s infinite alternate;
+
+@keyframes float {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(-10px);
+  }
 }
-@keyframes twinkle{
-    from {
-        background-color: lightslategray;
-    }
-    to{
-        background-color: lightseagreen;
-    }
-}
-.footer-text{
-    text-align: center;
-    color: blue;
+
+.footer-text {
+  text-align: center;
+  color: white;
 }
